@@ -1,175 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Abdullah Pervez - Business Student at Wilfrid Laurier University</title>
-  <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
-  <link rel="shortcut icon" href="/favicon/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-title" content="abdullah" />
-  <link rel="manifest" href="/favicon/site.webmanifest" />
-  <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --font-main: 'Averia Serif Libre', serif;
-      --color-text: #ffffff;
-      --icon-size: 2.5rem;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Abdullah Pervez ★ Business Student at Wilfrid Laurier University</title>
+    
+    <!-- Favicon (SVG format) -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <!-- Import 'Alice' font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base page styling and centering */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #c9daf8ff;
+            color: #ffffff;
+            font-family: 'Alice', serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
 
-    html, body {
-      height: 100%;
-      font-family: var(--font-main);
-      background: url('https://pervez.ca/lazaridis.jpg') no-repeat center center fixed;
-      background-size: cover;
-      color: var(--color-text);
-      overflow: hidden;
-    }
+        /* Container to keep elements aligned */
+        .content {
+            text-align: center;
+            padding: 20px;
+        }
 
-    body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-      text-align: center;
-      position: relative;
-    }
+        /* Main Heading styling */
+        h1 {
+            font-weight: normal;
+            margin: 0;
+            font-size: clamp(3.5rem, 8vw, 4.5rem); 
+            line-height: 1.1; 
+        }
 
-    .overlay {
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      background-color: white;
-      animation: fadeOut 2.5s ease forwards;
-      z-index: 10;
-    }
+        /* Generic anchor wrapper for the letters */
+        .anchor {
+            position: relative;
+        }
 
-    @keyframes fadeOut {
-      0% { opacity: 1; }
-      100% { opacity: 0; visibility: hidden; }
-    }
+        /* Unicode Star styling */
+        .star {
+            position: absolute;
+            bottom: 85%; 
+            left: 50%;
+            transform: translateX(-50%); 
+            font-size: 0.35em; 
+        }
 
-    .container {
-      max-width: 600px;
-      width: 100%;
-      opacity: 0;
-      animation: fadeInContainer 0s ease forwards;
-      animation-delay: 0s;
-    }
+        /* By default (Desktop), show the star on the p, hide the star on the a */
+        .star-mobile {
+            display: none;
+        }
+        .star-desktop {
+            display: block; 
+        }
 
-    @keyframes fadeInContainer {
-      to { opacity: 1; }
-    }
+        /* Links container styling */
+        .links {
+            margin-top: 1.5rem;
+            font-size: clamp(1.3rem, 3vw, 1.4rem);
+        }
 
-    .title {
-      font-size: 4.5rem;
-      font-weight: 400;
-      opacity: 0;
-      animation: fadeIn 0.5s ease forwards;
-      animation-delay: 0.5s;
-    }
+        /* Anchor tags (Hyperlinks) styling */
+        a {
+            color: #ffffff;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            transition: opacity 0.2s ease-in-out;
+        }
 
-    .title .bold {
-      font-weight: 700;
-    }
+        /* Hover effect for links */
+        a:hover {
+            opacity: 0.7;
+            text-decoration: none;
+        }
 
-    .subheading {
-      font-size: 2rem;
-      margin-top: 1rem;
-      line-height: 1.1;
-      opacity: 0;
-      animation: fadeIn 0.5s ease forwards;
-      animation-delay: 1s;
-    }
-
-    .icons {
-      display: flex;
-      justify-content: center;
-      margin-top: 3rem;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .icon-link {
-      opacity: 0;
-    }
-
-    .icon-link:nth-child(1) {
-      animation: fadeIn 0.25s ease forwards;
-      animation-delay: 1.5s;
-    }
-
-    .icon-link:nth-child(2) {
-      animation: fadeIn 0.25s ease forwards;
-      animation-delay: 1.75s;
-    }
-
-    .icon-link:nth-child(3) {
-      animation: fadeIn 0.25s ease forwards;
-      animation-delay: 2s;
-    }
-
-    .icon-link:nth-child(4) {
-      animation: fadeIn 0.25s ease forwards;
-      animation-delay: 2.25s;
-    }
-
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-
-    .icon-link img {
-      width: var(--icon-size);
-      transition: opacity 0.3s ease;
-    }
-
-    .icon-link img:hover {
-      opacity: 0.7;
-    }
-
-    @media (min-width: 768px) {
-      .title {
-        font-size: 4rem;
-      }
-
-      .subheading {
-        font-size: 1.25rem;
-      }
-
-      .icon-link img {
-        width: 2rem;
-      }
-    }
-  </style>
+        /* Mobile Breakpoint: Triggers around the time the text wraps */
+        @media (max-width: 550px) {
+            /* Flip the stars: hide the p star, show the a star */
+            .star-mobile {
+                display: block; 
+            }
+            .star-desktop {
+                display: none;
+            }
+            
+            /* Give the two stacked lines slightly more breathing room */
+            h1 {
+                line-height: 1.25; 
+            }
+        }
+    </style>
 </head>
 <body>
-  <div class="overlay"></div>
-  <main class="container">
-    <header>
-      <h1 class="title"><span class="bold">Abdullah Pervez</span></h1>
-      <p class="subheading">
-        Business Administration at<br>
-        Wilfrid Laurier University
-      </p>
-    </header>
-    <section class="icons">
-      <a class="icon-link" href="https://www.linkedin.com/in/abdullahpervez/">
-        <img src="https://img.icons8.com/windows/96/FFFFFF/linkedin.png" alt="LinkedIn">
-      </a>
-      <a class="icon-link" href="https://instagram.com/abdullahprz/">
-        <img src="https://img.icons8.com/windows/96/FFFFFF/instagram-new.png" alt="Instagram">
-      </a>
-      <a class="icon-link" href="mailto:perv0886@mylaurier.ca">
-        <img src="https://img.icons8.com/sf-regular/96/FFFFFF/new-post.png" alt="Email">
-      </a>
-    </section>
-  </main>
+
+    <div class="content">
+        <!-- 
+          The first anchor is on the second 'a' in abdullah (for mobile).
+          The second anchor is on the 'p' in pervez (for desktop). 
+        -->
+        <h1>abdull<span class="anchor">a<span class="star star-mobile">★</span></span>h <span class="anchor">p<span class="star star-desktop">★</span></span>ervez</h1>
+        
+        <div class="links">
+            <a href="https://www.linkedin.com/in/abdullahpervez/" target="_blank" rel="noopener noreferrer">linkedin</a> / 
+            <a href="https://www.instagram.com/abdullahprz" target="_blank" rel="noopener noreferrer">instagram</a>
+        </div>
+    </div>
+
 </body>
 </html>
